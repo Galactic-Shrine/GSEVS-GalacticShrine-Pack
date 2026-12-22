@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Pack`
 
 Bibliothèque GSEVS pour le format de paquets GsP et ses ressources.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

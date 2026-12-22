@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Pack`
 
 GSEVS library for the GsP pack format and its resources.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
